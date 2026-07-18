@@ -1,0 +1,5 @@
+n=input()
+num=n.split('+')
+num.sort()
+sum="+".join(num)
+print(sum)
